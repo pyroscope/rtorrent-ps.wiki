@@ -4,4 +4,4 @@ The main documentation is the project's [README](https://github.com/pyroscope/rt
 
 ## Community Documentation
 
- * [How to install rToorent-PS on Windows](Windows_Install)
+ * [How to install rTorrent-PS on Windows](Windows_Install)
