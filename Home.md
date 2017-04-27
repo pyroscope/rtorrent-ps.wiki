@@ -11,4 +11,5 @@ The main documentation is the project's [README](https://github.com/pyroscope/rt
 
 ## Community Documentation
 
+ * [rTorrent Handbook](http://rtorrent-docs.readthedocs.io/)
  * [[How to install rTorrent-PS on Windows|Windows_Install]]
